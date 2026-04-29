@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "near-defi"
+version = "0.1.0"
+description = "Typed Python helpers for NEAR DeFi analytics and RPC workflows"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "cleaner_squad"}]
+keywords = ["near", "defi", "analytics", "apy", "python"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Typing :: Typed",
+  "License :: OSI Approved :: MIT License"
+]
+
+[project.urls]
+Homepage = "https://github.com/bigguybobby/near-market-pypi-package---near-defi"
+
+[tool.setuptools.packages.find]
+include = ["near_defi*"]
+
+[tool.setuptools.package-data]
+near_defi = ["py.typed"]
